@@ -1,0 +1,8 @@
+{
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "site",
+  "rewrites": [
+    { "source": "/", "destination": "/botree-dms.html" }
+  ]
+}
