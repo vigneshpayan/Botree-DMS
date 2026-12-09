@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2026-12-09T07:45:06.043Z",
+        "reason": "Botree homepage v2.1 design system (site/styles.css) sets Geist as the brand face; this page must match it"
+      }
+    ]
+  }
+}

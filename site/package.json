@@ -1,0 +1,9 @@
+{
+  "name": "botree-dms-page",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Botree DMS product page (static HTML, homepage v2.1 design system)",
+  "scripts": {
+    "dev": "echo 'Botree DMS page → http://localhost:5173/botree-dms.html' && python3 -m http.server 5173"
+  }
+}

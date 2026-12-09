@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+cook/stills/
+cook/compare/
+**/hook.cache.json
+cook/refs/
